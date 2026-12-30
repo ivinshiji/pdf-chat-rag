@@ -1,0 +1,24 @@
+# Env / secrets
+.env
+.env.*
+*.key
+*.pem
+secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Generated eval outputs / uploaded test PDFs
+eval_results.csv
+eval_summary.csv
+*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

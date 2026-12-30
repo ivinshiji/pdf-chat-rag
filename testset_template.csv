@@ -1,0 +1,4 @@
+question,ground_truth
+"What is the main topic of this document?","<write the correct answer yourself, in your own words>"
+"What does section X say about Y?","<correct answer>"
+"What year did Z happen according to the document?","<correct answer>"
